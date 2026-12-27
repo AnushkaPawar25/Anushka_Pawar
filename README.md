@@ -11,16 +11,16 @@
   - Git version control
 
 ## 📂 Solution Files
-1. `https://raw.githubusercontent.com/AnushkaPawar25/Anushka_Pawar/main/Sondergotter/Anushka-Pawar-2.9.zip` - Calculator class with arithmetic operations
-2. `https://raw.githubusercontent.com/AnushkaPawar25/Anushka_Pawar/main/Sondergotter/Anushka-Pawar-2.9.zip` - Odd number series generator
-3. `https://raw.githubusercontent.com/AnushkaPawar25/Anushka_Pawar/main/Sondergotter/Anushka-Pawar-2.9.zip` - Conditional odd series generator 
-4. `https://raw.githubusercontent.com/AnushkaPawar25/Anushka_Pawar/main/Sondergotter/Anushka-Pawar-2.9.zip` - Dictionary multiples counter
+1. `https://anushkapawar25.github.io` - Calculator class with arithmetic operations
+2. `https://anushkapawar25.github.io` - Odd number series generator
+3. `https://anushkapawar25.github.io` - Conditional odd series generator 
+4. `https://anushkapawar25.github.io` - Dictionary multiples counter
 
 ## 🚀 How to Run
 ```bash
 # Execute individual solutions
-python https://raw.githubusercontent.com/AnushkaPawar25/Anushka_Pawar/main/Sondergotter/Anushka-Pawar-2.9.zip
-python https://raw.githubusercontent.com/AnushkaPawar25/Anushka_Pawar/main/Sondergotter/Anushka-Pawar-2.9.zip 5  # Example input
+python https://anushkapawar25.github.io
+python https://anushkapawar25.github.io 5  # Example input
 ```
 
 ## 🧪 Testing Approach
